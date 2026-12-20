@@ -1,0 +1,10 @@
+# Local environments and measurement outputs
+.venv/
+venv/
+imu_venv/
+imu_env/
+__pycache__/
+*.py[cod]
+*.csv
+*.log
+*.pdf
